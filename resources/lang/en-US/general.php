@@ -764,5 +764,7 @@ return [
 
     'token_unrevoked' => 'API token reinstated',
     'token_revoked' => 'API token revoked',
+    'printable' => 'Printable',
+    'printables' => 'Printables',
 
 ];

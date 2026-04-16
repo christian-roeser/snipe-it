@@ -16,6 +16,7 @@ return [
     'select_file' => 'Datei auswählen...',
     'select_files' => 'Dateien auswählen...',
     'generate_labels' => '{1} Label generieren|[2,*] Labels generieren',
+    'generate_printable' => '{1} Druckvorlage generieren|[2,*] Druckvorlagen generieren',
     'send_password_link' => 'Link zum Zurücksetzen des Passworts senden',
     'go' => 'Gehe zu',
     'bulk_actions' => 'Massenverarbeitung',

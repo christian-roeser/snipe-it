@@ -753,5 +753,7 @@ return [
     ],
 
     'months_plural' => '1 Monat|:count Monate',
+    'printable' => 'Druckvorlage',
+    'printables' => 'Druckvorlagen',
 
 ];
